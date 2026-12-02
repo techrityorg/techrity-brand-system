@@ -4,7 +4,7 @@
   "prefix": "techrity",
   "parent": null,
   "name": "Techrity",
-  "version": 4,
+  "version": 5,
   "meta": {
     "source": "canva",
     "brandKit": "Techrity Brand Kit (kAEom0PeZLs)",
@@ -14,7 +14,7 @@
       "techrity_letterhead": "DAEmaEhVXig",
       "Techrity Year in Review": "DAGjrkkonq8"
     },
-    "synced": "2026-11-22",
+    "synced": "2026-12-02",
     "styleGuide": "Techrity Style Guide V1.0 (Google Drive, 1ZtxLZi8UA4k1TH96CXx5yAuG9pklokZ5)",
     "uiKit": "Techrity web UI kit (Figma exports uploaded 22 Nov 2026): Color, Typography, Grid System, Grid layouts, Components, Pathway Card, Project overview, Label/View buttons, Dashboard header, Phosphor Icons",
     "breakpoints": [
@@ -48,7 +48,8 @@
         "label": "Mobile",
         "width": 428
       }
-    ]
+    ],
+    "figma": "Techrity Design System: https://www.figma.com/design/31zdFVBME27qChoCm8SiBX"
   },
   "color": {
     "themes": [
@@ -164,6 +165,36 @@
         "name": "ui-gray",
         "value": "#535252",
         "usage": "Web UI card fill (the pathway card's default state). White text 7.8:1; ui-cyan numerals 5.2:1."
+      },
+      {
+        "name": "ui-placeholder-text",
+        "value": "#c4c4c4",
+        "usage": "Placeholder and disabled text on dark cards (web UI kit, formerly \"Body Text grey\"). Only 1.7:1 on white: never body text on white."
+      },
+      {
+        "name": "ui-border-lavender",
+        "value": "#f7f4ff",
+        "usage": "Card borders and dividers on white in the web UI (formerly \"Border\")."
+      },
+      {
+        "name": "ui-surface-soft",
+        "value": "#f8fafb",
+        "usage": "Soft page and section background in the web UI (formerly \"Soft Grey\")."
+      },
+      {
+        "name": "ui-purple-bright",
+        "value": "#8b72fc",
+        "usage": "Bright purple for UI highlights and icons (formerly \"New Purple\"). White text 3.6:1: large or bold only."
+      },
+      {
+        "name": "ui-surface-lavender",
+        "value": "#e9e8f9",
+        "usage": "Lavender tint panels and chips in the web UI (formerly \"Light Purple\")."
+      },
+      {
+        "name": "ui-placeholder-grey",
+        "value": "#d9d9d9",
+        "usage": "Image placeholder grey (formerly \"Light BG Purple\"; it is neutral grey)."
       },
       {
         "name": "blue-10",
@@ -708,6 +739,59 @@
             "fontWeight": 400,
             "sample": "Software Developer (Intels)",
             "usage": "Paragraph Small (12.8px / 13px): captions, meta, tags."
+          }
+        ]
+      },
+      {
+        "name": "Web UI: body medium",
+        "styles": [
+          {
+            "name": "ui-paragraph-medium-xl",
+            "fontSize": "25px",
+            "lineHeight": 1.5,
+            "fontWeight": 500,
+            "sample": "Explore opportunities",
+            "usage": "Medium (500) labels, nav links, buttons and emphasised UI copy in the web UI kit."
+          },
+          {
+            "name": "ui-paragraph-medium-lg",
+            "fontSize": "24px",
+            "lineHeight": 1.5,
+            "fontWeight": 500,
+            "sample": "Explore opportunities",
+            "usage": "Medium (500) labels, nav links, buttons and emphasised UI copy in the web UI kit."
+          },
+          {
+            "name": "ui-paragraph-medium-md",
+            "fontSize": "22px",
+            "lineHeight": 1.5,
+            "fontWeight": 500,
+            "sample": "Explore opportunities",
+            "usage": "Medium (500) labels, nav links, buttons and emphasised UI copy in the web UI kit."
+          },
+          {
+            "name": "ui-paragraph-medium-md-sm",
+            "fontSize": "20px",
+            "lineHeight": 1.5,
+            "fontWeight": 500,
+            "sample": "Explore opportunities",
+            "usage": "Medium (500) labels, nav links, buttons and emphasised UI copy in the web UI kit."
+          },
+          {
+            "name": "ui-paragraph-medium",
+            "fontSize": "16px",
+            "lineHeight": 1.6,
+            "fontWeight": 500,
+            "sample": "Explore opportunities",
+            "usage": "Medium (500) labels, nav links, buttons and emphasised UI copy in the web UI kit."
+          },
+          {
+            "name": "ui-paragraph-medium-sm",
+            "fontSize": "12.8px",
+            "lineHeight": 1.5,
+            "fontWeight": 500,
+            "sample": "Explore opportunities",
+            "usage": "Medium (500) labels, nav links, buttons and emphasised UI copy in the web UI kit."
           }
         ]
       },
