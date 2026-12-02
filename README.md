@@ -215,13 +215,14 @@ Every brand shares the same six semantic roles (`surface`, `ink`, `heading`, `mu
 
 ## Where the System Lives
 
-The brand system exists in three places. Changes flow one way, so they never disagree:
+The brand system exists in four places. Changes flow one way, so they never disagree:
 
 | Place | What it holds | Role |
 |-------|---------------|------|
 | **Claude Design Systems** (Techrity · Tech for Good · Made For Good) | Tokens, guidelines, live component previews and assets | **Source of truth.** Edit tokens and guidance here first |
 | **This repo** | Token JSON and CSS, UI kit code, logo files, guideline PDFs | Code and file distribution, generated from the design systems |
 | **Canva** › *Techrity Design System* folder | Logos, palettes, UI kit references, guidelines as editable designs, plus a subfolder for each child brand | Day-to-day design work for the comms team |
+| **Figma** › [Techrity Design System](https://www.figma.com/design/31zdFVBME27qChoCm8SiBX) (team library) | Variables, colour and text styles, logos, T4G elements, the web UI kit and Phosphor icons for all three brands | The default library for every file in the Techrity Figma folder |
 
 **To change a token:**
 1. Edit it in the brand's Claude Design System.
@@ -232,6 +233,7 @@ The brand system exists in three places. Changes flow one way, so they never dis
    - a text colour fails WCAG AA
    - a token is missing its usage note
 4. If a logo or palette changed, re-import it into the Canva folder.
+5. Mirror the change in the Figma library (Primitives variables, with matching Web code syntax) and publish it.
 
 The Canva **Brand Kit** (colours, fonts and logo slots) is set by hand in Canva. Keep it in step with the values above.
 

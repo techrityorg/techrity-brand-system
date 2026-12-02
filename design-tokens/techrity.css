@@ -18,6 +18,12 @@
   --techrity-white: #ffffff;
   --techrity-ui-cyan: #6ce3fa;
   --techrity-ui-gray: #535252;
+  --techrity-ui-placeholder-text: #c4c4c4;
+  --techrity-ui-border-lavender: #f7f4ff;
+  --techrity-ui-surface-soft: #f8fafb;
+  --techrity-ui-purple-bright: #8b72fc;
+  --techrity-ui-surface-lavender: #e9e8f9;
+  --techrity-ui-placeholder-grey: #d9d9d9;
   --techrity-blue-10: #1e3a8a;
   --techrity-blue-20: #1e40af;
   --techrity-blue-30: #1d4ed8;
@@ -150,6 +156,12 @@
 .techrity-ui-paragraph-md-sm { font-family: var(--techrity-font-sans); font-size: 20px; line-height: 1.5; font-weight: 400; }
 .techrity-ui-paragraph { font-family: var(--techrity-font-sans); font-size: 16px; line-height: 1.6; font-weight: 400; }
 .techrity-ui-paragraph-sm { font-family: var(--techrity-font-sans); font-size: 12.8px; line-height: 1.5; font-weight: 400; }
+.techrity-ui-paragraph-medium-xl { font-family: var(--techrity-font-sans); font-size: 25px; line-height: 1.5; font-weight: 500; }
+.techrity-ui-paragraph-medium-lg { font-family: var(--techrity-font-sans); font-size: 24px; line-height: 1.5; font-weight: 500; }
+.techrity-ui-paragraph-medium-md { font-family: var(--techrity-font-sans); font-size: 22px; line-height: 1.5; font-weight: 500; }
+.techrity-ui-paragraph-medium-md-sm { font-family: var(--techrity-font-sans); font-size: 20px; line-height: 1.5; font-weight: 500; }
+.techrity-ui-paragraph-medium { font-family: var(--techrity-font-sans); font-size: 16px; line-height: 1.6; font-weight: 500; }
+.techrity-ui-paragraph-medium-sm { font-family: var(--techrity-font-sans); font-size: 12.8px; line-height: 1.5; font-weight: 500; }
 .techrity-ui-h1 { font-family: var(--techrity-font-sans); font-size: 60px; line-height: 1.15; font-weight: 700; }
 .techrity-ui-h2 { font-family: var(--techrity-font-sans); font-size: 46px; line-height: 1.2; font-weight: 700; }
 .techrity-ui-h3 { font-family: var(--techrity-font-sans); font-size: 32px; line-height: 1.25; font-weight: 700; }
